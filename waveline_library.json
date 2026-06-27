@@ -1,0 +1,13 @@
+{
+  "tracks": [],
+  "playlists": {},
+  "current_idx": -1,
+  "active_pl": null,
+  "seek_pos": 0.0,
+  "volume": 0.8,
+  "shuffle": false,
+  "repeat": false,
+  "duck_enabled": false,
+  "duck_level": 0.2,
+  "theme": "Sunset"
+}
